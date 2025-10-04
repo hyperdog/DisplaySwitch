@@ -1,0 +1,60 @@
+# ---- Visual Studio / .NET build outputs ----
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+TestResults/
+*.svclog
+*.pidb
+*.cache
+*.log
+
+# ---- User-specific files ----
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ---- VS / Rider / IDE metadata ----
+.vs/
+.idea/
+*.iml
+
+# ---- NuGet ----
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+project.lock.json
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+
+# ---- Misc ----
+_ReSharper*/
+*.resharper
+*.DotSettings.user
+
+# ---- Publish outputs ----
+[Bb]uild/
+[Pp]ublish/
+
+# ---- Node / web (if any) ----
+node_modules/
+
+# ---- Local settings ----
+appsettings.Development.json
+appsettings.Local.json
+
+# ---- Artifacts ----
+*.exe
+*.dll
+*.pdb
+*.mdb
+*.db
+*.bak
+
+# Keep these docs tracked
+!SPEC.md
+!USER_MANUAL.md
+!CHAT_LOG.md
